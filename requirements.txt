@@ -1,0 +1,15 @@
+streamlit
+python-dotenv
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-openai
+faiss-cpu
+sentence-transformers
+pypdf
+python-docx
+openpyxl
+reportlab
+Pillow
+PyYAML
+docx2txt
