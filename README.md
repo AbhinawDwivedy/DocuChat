@@ -10,7 +10,7 @@
 **DocuChat AI** is a production-ready RAG (Retrieval-Augmented Generation) platform designed to transform how you interact with your data. Whether you are a lawyer reviewing contracts, a financial analyst crunching numbers, or a recruiter screening resumes, DocuChat AI adapts to your needs.
 
 ![DocuChat Demo](image.png)
-*> Screenshots placeholder: Add a screenshot of the application here*
+
 
 ---
 
